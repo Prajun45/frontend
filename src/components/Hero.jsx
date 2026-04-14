@@ -134,7 +134,7 @@ const Hero = () => {
             >
               <div className="w-full h-full rounded-full border-[6px] border-white/10 overflow-hidden shadow-2xl bg-gradient-to-b from-slate-800 to-slate-900 group">
                 <img
-                  src="/Prajun3.JPG"
+                  src="/Prajun3.jpg"
                   alt="Prajun Acharya"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                   onError={(e) => {
